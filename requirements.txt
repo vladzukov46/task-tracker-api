@@ -1,0 +1,8 @@
+fastapi==0.141.1
+uvicorn==0.52.1
+SQLAlchemy==2.0.59
+psycopg[binary]==3.3.10
+pwdlib[argon2]==0.4.2
+PyJWT==2.13.0
+python-dotenv==1.2.2
+pydantic[email]==2.13.4
